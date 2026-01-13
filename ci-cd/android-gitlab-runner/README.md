@@ -9,3 +9,4 @@ docker push  github.com/base/android-base
 ### 2.运行gitlab-ci.yml 打包应用
 
 ### 3.从gitlab pipelines 界面 action列下载打包好的成品
+<img width="1548" height="497" alt="image" src="https://github.com/user-attachments/assets/b0ba2108-cd47-4772-8e54-8a9d4af42d40" />
