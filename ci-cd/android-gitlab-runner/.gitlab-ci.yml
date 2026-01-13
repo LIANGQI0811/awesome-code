@@ -1,0 +1,15 @@
+image: github.com/base/android-base
+
+stages:
+  - build
+build:
+  stage: build
+  tags:
+    - docker
+  script:
+    - gradle assembleRelease
+  artifacts:
+    paths:
+      - app/build/outputs/apk/**/*.apk
+    expire_in: 7 days
+    when: on_success
